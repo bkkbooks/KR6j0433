@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6j0433/t/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 佛說俱利伽羅大龍勝外道伏陀羅尼經
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T21/T21n1206.xml
+    old_id: T21n1206
+hash: sha256:554f794ed2c8e40b689e3093e16e52fd2270ca510d6a196e71134d7a01f1b6ad

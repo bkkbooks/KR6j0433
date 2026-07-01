@@ -1,0 +1,39 @@
+canonical_identifier: bkk:krp/KR6j0433/v1
+canonical_location: https://kanripo.org/bkk/KR6j0433/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 佛說俱利伽羅大龍勝外道伏陀羅尼經
+  identifiers:
+    alt_id:
+    - T21n1206
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T21/T21n1206.xml
+    old_id: T21n1206
+  edition:
+    short: bkk
+assets:
+  parts:
+  - {seq: 0, filename: KR6j0433_000.yaml, hash: 'sha256:554f794ed2c8e40b689e3093e16e52fd2270ca510d6a196e71134d7a01f1b6ad'}
+  - {seq: 1, filename: KR6j0433_001.yaml, hash: 'sha256:0267825d47714d6e46c306387abe917edf40d8f573b05e184c54180c27e16df7'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6j0433_000.markers.yaml, hash: 'sha256:5bfb644d3d154a48476e258f286648bb1e74e84edd6d6662ebc6056d0db72645'}
+  - {seq: 1, role: markers, filename: assets/KR6j0433_001.markers.yaml, hash: 'sha256:bf5a64f6ed0a33bd6fef9fdec63d8fc91bbc4bf06febea5857a63e4a3f85f52f'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6j0433_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 414
+  label: '佛說俱利伽羅大龍勝外道伏陀
+
+    羅尼經'
+  type: juan
+  level: 1
+hash: sha256:f8c9b516b7d4ec0066644523e571f3009cc30070d2d4cbce61173356c0ecac04
+editions:
+- short: T
