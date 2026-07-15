@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6j0433/v1
 canonical_location: https://kanripo.org/bkk/KR6j0433/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 佛說俱利伽羅大龍勝外道伏陀羅尼經
   identifiers:
@@ -17,10 +17,10 @@ metadata:
 assets:
   parts:
   - {seq: 0, filename: KR6j0433_000.yaml, hash: 'sha256:554f794ed2c8e40b689e3093e16e52fd2270ca510d6a196e71134d7a01f1b6ad'}
-  - {seq: 1, filename: KR6j0433_001.yaml, hash: 'sha256:0267825d47714d6e46c306387abe917edf40d8f573b05e184c54180c27e16df7'}
+  - {seq: 1, filename: KR6j0433_001.yaml, hash: 'sha256:95a373649e7c06f54956ce68f1c5e617140a57740517d7e3e787d1a64063c8c3'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6j0433_000.markers.yaml, hash: 'sha256:5bfb644d3d154a48476e258f286648bb1e74e84edd6d6662ebc6056d0db72645'}
-  - {seq: 1, role: markers, filename: assets/KR6j0433_001.markers.yaml, hash: 'sha256:bf5a64f6ed0a33bd6fef9fdec63d8fc91bbc4bf06febea5857a63e4a3f85f52f'}
+  - {seq: 1, role: markers, filename: assets/KR6j0433_001.markers.yaml, hash: 'sha256:873900ce8cc35d046923c37f579185fd1455247d951fb1f35d911a65f25e62af'}
 table_of_contents:
 - ref:
     seq: 1
@@ -34,6 +34,9 @@ table_of_contents:
     羅尼經'
   type: juan
   level: 1
-hash: sha256:f8c9b516b7d4ec0066644523e571f3009cc30070d2d4cbce61173356c0ecac04
+hash: sha256:1e8dfae3a40c2db11c55ea609784329ae98a578e8a8c955cd1b2f9bc07aed541
 editions:
 - short: T
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
